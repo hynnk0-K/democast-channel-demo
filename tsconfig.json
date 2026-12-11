@@ -1,0 +1,56 @@
+{
+  "compilerOptions": {
+    /* === 기본 설정 === */
+    "target": "esnext",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true, // ✅ Next.js는 자체적으로 빌드하므로 TS에서 파일 출력 X
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    /* === 선택적 고급 옵션 === */
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    /* === Next.js 전용 === */
+    "incremental": true, // 빌드 속도 개선
+    "allowImportingTsExtensions": false,
+    "noUncheckedSideEffectImports": false,
+    /* === Path alias 설정 === */
+    "baseUrl": "./",
+    "paths": {
+      "@/*": [
+        "src/*"
+      ]
+    },
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    "next-env.d.ts",
+    ".next/types/**/*.ts",
+    "src/components/layout/TheSidebar.jsx",
+    "src/app/(login)/Login.jsx",
+    "src/auth.js",
+    "src/app/api/actions/authAction.js",
+    "src/app/api/auth/[...nextauth]/route.js",
+    ".next/dev/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

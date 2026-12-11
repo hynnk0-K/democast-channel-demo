@@ -1,0 +1,221 @@
+.tiptap p {
+  margin: 0;
+  line-height: 1.5;
+  font-size: 1rem;
+}
+
+.tiptap blockquote {
+  border-left: 4px solid var(--primary);
+  margin: 12px 0;
+  padding-left: 10px;
+}
+
+.tiptap .ProseMirror img,
+.tiptap .ProseMirror iframe {
+  display: block;
+  width: 100%;
+  max-width: 558px;
+  height: 330px;
+  outline: none;
+  cursor: pointer;
+  margin: 16px 0;
+}
+
+.tiptap pre {
+  margin: 0 4px;
+}
+.tiptap code {
+  background-color: var(--gray-G8);
+  padding: 4px 6px;
+  border-radius: 4px;
+  font-size: 14px;
+  color: var(--secondary);
+}
+
+.tiptap ul,
+.tiptap ol {
+  margin: 12px 0;
+}
+.tiptap ul li,
+.tiptap ol li {
+  margin: 6px 0;
+  margin: 0;
+  line-height: 1.5;
+  font-size: 1rem;
+}
+
+.tiptap p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  color: var(--line1);
+  pointer-events: none;
+  height: 0;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.tiptap ul[data-type="taskList"] li {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.tiptap ul[data-type="taskList"] input[type="checkbox"] {
+  all: unset;
+  box-sizing: border-box;
+  display: inline-block;
+  width: 20px;
+  border-radius: 4px;
+  border: 1px solid var(--line1);
+  cursor: pointer;
+  position: relative;
+  vertical-align: middle;
+  aspect-ratio: 1 / 1;
+  background-color: var(--text-white);
+}
+
+.tiptap ul[data-type="taskList"] input[type="checkbox"]:checked {
+  border-color: var(--primary);
+  background: var(--primary) url("/icon-check.svg") no-repeat center / 1rem;
+}
+
+.post-list-item,
+.post-list-item * {
+  all: unset;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.8;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  background-color: transparent !important;
+  color: inherit !important;
+}
+
+.alarm-list-item,
+.alarm-list-item * {
+  all: unset;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  background-color: transparent !important;
+  color: inherit !important;
+  margin: 0;
+}
+
+.admin-cell,
+.admin-cell * {
+  all: unset;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.2;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  background-color: transparent !important;
+  color: var(--text-G6) !important;
+}
+
+@media (max-width: 768px) {
+  .post-list-item,
+  .post-list-item * {
+    font-size: 15px;
+  }
+}
+
+.post-detail-box {
+  font-size: 1rem;
+  line-height: 1.8;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  color: var(--text-black);
+}
+
+.post-detail-box h1,
+.post-detail-box h2,
+.post-detail-box h3 {
+  margin: 4px 0;
+}
+
+.post-detail-box blockquote {
+  border-left: 4px solid var(--primary);
+  margin: 12px 0;
+  padding-left: 10px;
+}
+
+.post-detail-box pre,
+.post-detail-box code {
+  margin: 0 4px;
+  white-space: pre-wrap;
+}
+.post-detail-box code {
+  background-color: var(--gray-G8);
+  padding: 4px 6px;
+  border-radius: 4px;
+  font-size: 14px;
+  color: var(--secondary);
+}
+
+.post-detail-box ul,
+.post-detail-box ol {
+  margin: 12px 0;
+}
+
+.post-detail-box p {
+  margin-top: 0;
+  font-size: 1rem;
+  line-height: 1.8;
+  white-space: pre-line;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.post-detail-box p:empty {
+  min-height: 1.8em;
+  display: block;
+}
+
+.post-detail-box img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 16px 0;
+  border-radius: 10px;
+}
+
+.post-detail-box iframe {
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  display: block;
+  margin: 16px 0;
+  border-radius: 10px;
+}
+
+.post-detail-box ul[data-type="taskList"] {
+  list-style: none;
+  padding-left: 0;
+  margin: 12px 0;
+}
+
+.post-detail-box ul[data-type="taskList"] li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.post-detail-box ul[data-type="taskList"] li::before {
+  content: "";
+  width: 20px;
+  border-radius: 4px;
+  border: 1px solid var(--line1);
+  position: relative;
+  vertical-align: middle;
+  aspect-ratio: 1 / 1;
+  background-color: var(--text-white);
+  flex-shrink: 0;
+}
+
+.post-detail-box ul[data-type="taskList"] li[data-checked="true"]::before {
+  border-color: var(--primary);
+  background: var(--primary) url("/icon-check.svg") no-repeat center / 1rem;
+}

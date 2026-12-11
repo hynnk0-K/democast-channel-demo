@@ -1,0 +1,466 @@
+:root,
+:root[data-theme="MACHINE"] {
+  /* 기본 */
+  --background: #ffffff;
+  --foreground: #000000;
+
+  /* 브랜드 컬러 */
+  --primary: #ff5500;
+  --secondary: #eb5757;
+
+  /* 상태 컬러 */
+  --success: #67c23a;
+  --info: #3c3c3c;
+  --error: #b42200;
+  --warning: #d5a100;
+
+  /* 그레이 스케일 */
+  --gray-G80: #3c3c3c;
+  --gray-G70: #7d7d7d;
+  --gray-G65: #939494;
+  --gray-G60: #9ea1a4;
+  --gray-G55: #a9afb3;
+  --gray-G50: #b3b3b3;
+  --gray-G45: #c7c7c7;
+  --gray-G40: #c5c5c5;
+  --gray-G35: #d9d9d9;
+  --gray-G33: #dddddd;
+  --gray-G30: #e0e0e0;
+  --gray-G25: #dcdff6;
+  --gray-G22: #e4e4e4;
+  --gray-G20: #ededed;
+  --gray-G18: #ececec;
+  --gray-G15: #fcfcfc;
+  --gray-G12: #f7f7f7;
+  --gray-G10: #fafafa;
+  --gray-G8: #eeeeee;
+  --gray-G5: #0000000d;
+
+  /* 텍스트 */
+  --text-black: #000000;
+  --text-white: #ffffff;
+  --text-G1: #161718;
+  --text-G2: #212121;
+  --text-G3: #2c2c2c;
+  --text-G4: #353636;
+  --text-G5: #363737;
+  --text-G6: #333333;
+  --text-G7: #666666;
+  --text-G8: #858585;
+  --text-G9: #777777;
+  --text-G10: #878d91;
+  --text-G11: #868787;
+  --text-G12: #606266;
+
+  --line1: #b5b5b5;
+  --line2: #cfcfcf;
+  --line3: #0000001a;
+  --line4: #363737;
+  --line5: #333333;
+
+  --color-accent1: #b42200;
+  --color-accent2: #d5a100;
+  --color-accent3: #37405a;
+  --color-accent4: #d5f5ff;
+  --color-accent5: #fedfff;
+  --color-accent6: #e9ffc9;
+  --color-accent7: #fffde1;
+  --color-accent8: #f6f6f4;
+
+  --background-main: #ffffff;
+  --background-dashboard: #ffffff;
+  --background-admin: #f1f2f4ff;
+
+  --btn-secondary: #eeeeee;
+  --btn-dark: #666666;
+  --btn-disabled: #e4e4e4;
+}
+:root[data-theme="DARK"] {
+  /* 기본 */
+  --background: #0f0f0f;
+  --foreground: #ffffff;
+
+  /* 브랜드 컬러 */
+  --primary: #ff5500;
+  --secondary: #eb5757;
+
+  /* 상태 컬러 */
+  --success: #67c23a;
+  --info: #272727;
+  --error: #b42200;
+  --warning: #d5a100;
+
+  /* 그레이 스케일 */
+  --gray-G80: #272727;
+  --gray-G70: #272727;
+  --gray-G65: #272727;
+  --gray-G60: #9ea1a4;
+  --gray-G55: #aaaaaa;
+  --gray-G50: #aaaaaa;
+  --gray-G45: #aaaaaa;
+  --gray-G40: #aaaaaa;
+  --gray-G35: #aaaaaa;
+  --gray-G33: #858585;
+  --gray-G30: #aaaaaa;
+  --gray-G25: #aaaaaa;
+  --gray-G22: #aaaaaa;
+  --gray-G20: #272727;
+  --gray-G18: #303030;
+  --gray-G15: #303030;
+  --gray-G12: #303030;
+  --gray-G10: #272727;
+  --gray-G8: #121212;
+  --gray-G5: #aaaaaa;
+
+  /* 텍스트 */
+  --text-black: #ffffff;
+  --text-white: #000000;
+  --text-G1: #ffffff;
+  --text-G2: #ffffff;
+  --text-G3: #ffffff;
+  --text-G4: #aaaaaa;
+  --text-G5: #aaaaaa;
+  --text-G6: #aaaaaa;
+  --text-G7: #aaaaaa;
+  --text-G8: #aaaaaa;
+  --text-G9: #aaaaaa;
+  --text-G10: #aaaaaa;
+  --text-G11: #aaaaaa;
+  --text-G12: #aaaaaa;
+
+  --line1: #535353;
+  --line2: #535353;
+  --line3: #303030;
+  --line4: #aaaaaa;
+  --line5: #aaaaaa;
+
+  --color-accent1: #b42200;
+  --color-accent2: #d5a100;
+  --color-accent3: #37405a;
+  --color-accent4: #d5f5ff;
+  --color-accent5: #fedfff;
+  --color-accent6: #e9ffc9;
+  --color-accent7: #fffde1;
+  --color-accent8: #f6f6f4;
+
+  --background-main: #0f0f0f;
+  --background-dashboard: #282828;
+  --background-admin: #1a1a1a;
+
+  --btn-secondary: #212121;
+  --btn-dark: #121212;
+  --btn-disabled: #212121;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="MACHINE"] {
+    /* 기본 */
+    --background: #0f0f0f;
+    --foreground: #ffffff;
+
+    /* 브랜드 컬러 */
+    --primary: #ff5500;
+    --secondary: #eb5757;
+
+    /* 상태 컬러 */
+    --success: #67c23a;
+    --info: #272727;
+    --error: #b42200;
+    --warning: #d5a100;
+
+    /* 그레이 스케일 */
+    --gray-G80: #272727;
+    --gray-G70: #272727;
+    --gray-G65: #272727;
+    --gray-G60: #9ea1a4;
+    --gray-G55: #aaaaaa;
+    --gray-G50: #aaaaaa;
+    --gray-G45: #aaaaaa;
+    --gray-G40: #aaaaaa;
+    --gray-G35: #aaaaaa;
+    --gray-G33: #858585;
+    --gray-G30: #aaaaaa;
+    --gray-G25: #aaaaaa;
+    --gray-G22: #aaaaaa;
+    --gray-G20: #272727;
+    --gray-G18: #303030;
+    --gray-G15: #303030;
+    --gray-G12: #303030;
+    --gray-G10: #272727;
+    --gray-G8: #121212;
+    --gray-G5: #aaaaaa;
+
+    /* 텍스트 */
+    --text-black: #ffffff;
+    --text-white: #000000;
+    --text-G1: #ffffff;
+    --text-G2: #ffffff;
+    --text-G3: #ffffff;
+    --text-G4: #aaaaaa;
+    --text-G5: #aaaaaa;
+    --text-G6: #aaaaaa;
+    --text-G7: #aaaaaa;
+    --text-G8: #aaaaaa;
+    --text-G9: #aaaaaa;
+    --text-G10: #aaaaaa;
+    --text-G11: #aaaaaa;
+    --text-G12: #aaaaaa;
+
+    --line1: #535353;
+    --line2: #535353;
+    --line3: #303030;
+    --line4: #aaaaaa;
+    --line5: #aaaaaa;
+
+    --color-accent1: #b42200;
+    --color-accent2: #d5a100;
+    --color-accent3: #37405a;
+    --color-accent4: #d5f5ff;
+    --color-accent5: #fedfff;
+    --color-accent6: #e9ffc9;
+    --color-accent7: #fffde1;
+    --color-accent8: #f6f6f4;
+
+    --background-main: #0f0f0f;
+    --background-dashboard: #282828;
+    --background-admin: #1a1a1a;
+
+    --btn-secondary: #212121;
+    --btn-dark: #121212;
+    --btn-disabled: #212121;
+  }
+}
+
+/* 모바일 클릭 포커스 디자인 제거 */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:root {
+  font-size: 16px; /* 기본 1rem = 16px */
+}
+
+/* 360px 미만에서만 최소 너비 적용 */
+@media (max-width: 359px) {
+  body {
+    min-width: 360px;
+    overflow-x: auto;
+  }
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100dvh;
+  height: 100%;
+}
+
+body {
+  color: var(--text-black) !important;
+}
+
+/* 크롬 자동 완성 input 배경 제거 코드 */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-text-fill-color: var(--foreground) !important;
+  -webkit-box-shadow: 0 0 0px 1000px var(--background) inset !important;
+  box-shadow: 0 0 0px 1000px var(--background) inset !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+input:autofill,
+input:autofill:hover,
+input:autofill:focus,
+input:autofill:active {
+  -webkit-text-fill-color: var(--foreground) !important;
+  -webkit-box-shadow: 0 0 0px 1000px var(--background) inset !important;
+  box-shadow: 0 0 0px 1000px var(--background) inset !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+::-webkit-scrollbar {
+  height: 8px;
+  width: 8px; /* 스크롤바의 너비 */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--gray-G18); /* 스크롤바 thumb 색상 */
+  border-radius: 8px; /* 스크롤바 thumb의 둥근 모서리 */
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+  width: 0;
+}
+
+@media (max-width: 768px) {
+  ::-webkit-scrollbar {
+    height: 4px;
+    width: 4px;
+  }
+}
+
+.MuiOutlinedInput-root:hover fieldset,
+.MuiOutlinedInput-root.Mui-focused fieldset {
+  border-color: var(--primary) !important;
+}
+
+.MuiOutlinedInput-root.Mui-disabled fieldset {
+  border-color: var(--gray-G30) !important; /* 또는 원하는 색 */
+}
+
+.MuiOutlinedInput-input {
+  padding: 10px !important;
+}
+
+.MuiCheckbox-root {
+  color: #a9afb3 !important; /* 기본 색상 */
+  min-width: 20px !important;
+  min-height: 20px !important;
+  transition: all 0.2s ease-in-out;
+  padding: 0 !important;
+}
+
+/* 체크됐을 때 색상 */
+.MuiCheckbox-root.Mui-checked {
+  color: var(--primary) !important;
+}
+
+/* hover 시 효과 */
+.MuiCheckbox-root:hover {
+  background-color: rgba(0, 0, 0, 0.1) !important;
+}
+
+.text-max-1line {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+  text-overflow: ellipsis;
+  word-break: break-all;
+  white-space: normal;
+  overflow: hidden;
+}
+
+.text-max-2line {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  text-overflow: ellipsis;
+  word-break: break-all;
+  white-space: normal;
+  overflow: hidden;
+}
+
+.text-max-3line {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-all;
+  white-space: normal;
+}
+
+
+/* 공통 selectBox */
+.select-menu-paper {
+  border: 1px solid #dcdfe6 !important;
+  border-radius: 6px !important;
+  box-shadow: 0px 2px 12px -2px #0000001a !important;
+  overflow: hidden !important;
+  color: var(--text-G5) !important;
+}
+
+/* 드롭다운 내부 리스트 (ul 태그) */
+.select-menu-list {
+  padding: 6px 0 !important;
+}
+
+.MuiSelect-select.display-empty {
+  color: var(--text-black) !important;
+}
+
+/* 각 항목 (MenuItem) */
+.select-menu-list .MuiMenuItem-root {
+  text-align: left !important;
+  font-weight: 500 !important;
+  font-size: 14px !important;
+  line-height: 140% !important;
+  padding: 5px 20px !important;
+  transition: all 0.2s ease !important;
+}
+
+/* hover 시 */
+.select-menu-list .MuiMenuItem-root:hover {
+  background-color: var(--gray-G12) !important;
+}
+
+/* 선택된 항목 */
+.select-menu-list .MuiMenuItem-root.Mui-selected {
+  background-color: var(--gray-G12) !important;
+}
+
+.MuiIconButton-root {
+  padding: 0 !important;
+}
+
+.textarea-base,
+.input-base {
+  all: unset;
+  height: 40px;
+  background-color: var(--background-main);
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  box-sizing: border-box;
+  text-indent: 20px;
+  font-size: 14px;
+  font-family: "Noto Sans KR";
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+@media (max-width: 768px) {
+  .textarea-base,
+  .input-base {
+    font-size: 13px;
+  }
+}
+
+.textarea-disabled-,
+.input-disabled {
+  all: unset;
+  min-height: 40px;
+  background-color: var(--gray-G22);
+  color: #858585;
+  border: 1px solid #0000001a;
+  border-radius: 6px;
+  box-sizing: border-box;
+  text-indent: 20px;
+  font-size: 14px;
+  font-family: "Noto Sans KR";
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+@media (max-width: 768px) {
+  .textarea-disabled-,
+  .input-disabled {
+    font-size: 13px;
+  }
+}
+.textarea-base {
+  padding: 14px 20px;
+  text-indent: 0;
+}
+
+.textarea-base::placeholder,
+.input-base::placeholder {
+  color: #858585;
+}
+
+.textarea-base:focus,
+.input-base:focus {
+  border-color: var(--foreground) !important;
+}
